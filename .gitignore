@@ -53,3 +53,4 @@ Thumbs.db
 .vscode/
 
 firebase-adminsdk*.json
+*.json
